@@ -1,0 +1,10 @@
+{
+  "version": "1.2.0",
+  "title": "Britto Outreach v1.2.0 (Windows)",
+  "notes": "What's new in v1.2.0:\n• Built-in Automatic Update Notifications & One-Click In-App Updater (live progress bar, release notes, restart & install while keeping 100% of your data).\n• Full Follow-Up Email composer (non-replied, unopened, clicked-not-replied, or single buyer).\n• Upgraded Campaign Funnel Reports, Top Clicked Links & manual open/click tracking.\n• Super Admin Recent Sign-Ups table with today & 7-day signup stats.\n• Help → Check for Updates menu & Settings → Software Updates card.",
+  "downloadUrl": "https://github.com/Ruddro420/britto-outreach/releases/download/v1.2.0/Britto-Outreach-Setup-1.2.0.exe",
+  "releaseUrl": "https://github.com/Ruddro420/britto-outreach/releases/tag/v1.2.0",
+  "assetName": "Britto-Outreach-Setup-1.2.0.exe",
+  "assetSize": 125799063,
+  "publishedAt": "2026-12-20T13:20:00Z"
+}
